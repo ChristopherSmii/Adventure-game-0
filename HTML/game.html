@@ -27,7 +27,7 @@
         <div id="character" class="card col-sm-4">
           <div class="card-body">
             <!-- character name and more -->
-            <h5 id="mainCharacterName" class="card-title">Character name</h3>
+            <h5 id="mainCharacterName" class="card-title">Character name</h5>
               <div id="mainCharacterFace"></div>
             <p id="gender" class="card-text mt-2"></p>
             <p id="age" class="card-text"></p>
@@ -57,9 +57,10 @@
           </div>
           <div class="container">
             <!-- Buttons -->
-            <button id="useItem" class="semi-visible btn btn-dark col-12 m-1">use item</button>
-            <button id="deleteItem" class="semi-visible btn btn-dark col-12 m-1">delete item</button>
-            <button id="moveItem" class="semi-visible btn btn-dark col-12 m-1">move item</button>
+            <p class="text-muted small mb-1 mt-2">Click an item to select it, double-click to use it. Hover for details.</p>
+            <button id="useItem" class="btn btn-dark col-12 m-1" disabled>use item</button>
+            <button id="deleteItem" class="btn btn-dark col-12 m-1" disabled>delete item</button>
+            <button id="moveItem" class="btn btn-dark col-12 m-1" disabled>move to shelter</button>
           </div>
         </div>
       </div>
@@ -68,10 +69,19 @@
     <div id="mainGameDisplay" class="container mt-5 mb-3">
       <div class="row">
         <div class="col-4 border">
-          <div id="health">health</div>
-          <div id="hunger">hunger</div>
-          <div id="thirst">thirst</div>
-          <h5 style="text-align: center;">condition</h4>
+          <div class="stat mt-2">
+            <div id="health">health</div>
+            <div class="progress"><div id="healthBar" class="progress-bar bg-success"></div></div>
+          </div>
+          <div class="stat">
+            <div id="hunger">hunger</div>
+            <div class="progress"><div id="hungerBar" class="progress-bar bg-warning"></div></div>
+          </div>
+          <div class="stat">
+            <div id="thirst">thirst</div>
+            <div class="progress"><div id="thirstBar" class="progress-bar bg-info"></div></div>
+          </div>
+          <h5 style="text-align: center;">condition</h5>
           <p style="text-align: center;" id="characterCondition">Empty</p>
 
         </div>
@@ -80,13 +90,14 @@
             <div id="storyTitle" style="text-align: center;">Chapter 1</div>
 
             <p class="" id="storyTeller"></p>
+            <p class="fst-italic" id="itemMessage"></p>
           </div>
         </div>
       </div>
       <!-- shelter inventory -->
       <div class="container" id="shelterInventory">
         <h2 style="text-align: center;">shelter</h2>
-        <divs class="backpack">
+        <div class="backpack">
           <div class="ss" id="ss0"></div>
           <div class="ss" id="ss1"></div>
           <div class="ss" id="ss2"></div>
@@ -111,19 +122,24 @@
           <div class="ss" id="ss21"></div>
           <div class="ss" id="ss22"></div>
           <div class="ss" id="ss23"></div>
-        </divs>
+        </div>
       </div>
       <!-- Continue Buttons -->
           <div class="container">
             
               <button id="upgradeButton" class="btn btn-dark col-12 m-1">shelter upgrades</button>
               <button id="continue" class="btn btn-dark col-12 m-1">continue</button>
+              <div id="dayActions" class="row g-2 m-0 d-none">
+                <div class="col-md-4"><button id="actScavenge" class="btn btn-dark w-100" title="Search the ruins for supplies. Tiring, and you might get hurt.">Scavenge</button></div>
+                <div class="col-md-4"><button id="actWater" class="btn btn-dark w-100" title="Look for clean water to drink and to refill empty bottles.">Look for water</button></div>
+                <div class="col-md-4"><button id="actRest" class="btn btn-dark w-100" title="Stay in the shelter. Recover health, or try to shake off sickness.">Rest</button></div>
+              </div>
               
           
         </div>
       </div>
       <div class="container">
-      <div id="fullStoryDisplay" class="container">test</div>
+      <div id="fullStoryDisplay" class="container"></div>
       <button id="playAgain" class="btn btn-dark col-12 m-1">Play Again</button>
       </div>
       

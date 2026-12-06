@@ -271,3 +271,26 @@ const happyDreams = [
   "You're on a grand adventure, exploring magical lands and discovering hidden treasures.",
   "You achieve your wildest dreams, feeling a sense of fulfillment and contentment.",
 ];
+//water
+const waterFoundTexts = [
+  "You follow the sound of dripping water to a cracked pipe still running clean.",
+  "A rain barrel behind a collapsed house is still half full.",
+  "You find a small stream that looks clear enough to drink.",
+];
+const noWaterTexts = [
+  "Every puddle you find is oily and foul. You return empty-handed.",
+  "The river you remembered has dried to cracked mud.",
+  "You search for hours but find no water you would dare to drink.",
+];
+const injuryTexts = [
+  "You cut your hand on jagged metal while digging through debris.",
+  "A rotten floorboard gives way and you twist your ankle.",
+];
+//survival item tooltips
+const itemDescriptions = {
+  "First aid kit": "First aid kit: +25 health, cures your condition",
+  "Medications": "Medications: +5 health, cures your condition",
+  "Multi-vitamins": "Multi-vitamins: +5 health, cures your condition",
+  "hygiene items": "Hygiene items: lifts your mood",
+  "Map and compass": "Map and compass: find out where you are (doubles your score)",
+};

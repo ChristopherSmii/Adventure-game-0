@@ -39,7 +39,7 @@
   border: 2px solid black;
   height: 2rem;
   padding-left: 2px;
-  transition: 0.3;
+  transition: 0.3s;
   user-select: none;
 }
 .bs:hover {
@@ -49,4 +49,28 @@
 .ss:hover {
   opacity: 0.6;
   background-color: aliceblue;
+}
+.bs.empty-slot,
+.ss.empty-slot {
+  color: #999;
+  font-style: italic;
+}
+.bs.selected,
+.ss.selected {
+  outline: 3px solid #0d6efd;
+  background-color: #cfe2ff;
+  opacity: 1;
+}
+.stat {
+  margin-bottom: 0.5rem;
+}
+.progress-bar {
+  transition: width 0.4s ease;
+}
+.progress-bar.low {
+  animation: pulse 1s infinite alternate;
+}
+@keyframes pulse {
+  from { opacity: 1; }
+  to { opacity: 0.4; }
 }
